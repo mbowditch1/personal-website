@@ -1,0 +1,10 @@
+---
+title: "Publications"
+bibliography: publications.bib
+csl: acm-sig-proceedings.csl # The citation style file you downloaded
+---
+
+## My Publications
+
+::: {#refs}
+:::

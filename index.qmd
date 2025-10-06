@@ -1,0 +1,109 @@
+---
+validate-yaml: false
+bibliography:
+  publications: publications.bib
+  main: other_papers.bib
+citeproc: false
+filters:
+  - at: pre-render
+    path: _extensions/pandoc-ext/multibib/multibib.lua
+---
+
+## About Me
+::: {.hero}
+<div class="hero-left">
+  <img src="images/profile_2_cropped.png" alt="Profile Image" class="profile-image" />
+</div>
+<div class="hero-right">
+  <p>Hi, I'm Matt, a PhD student at the University of Warwick's [Mathematics for Real-World Systems CDT](https://warwick.ac.uk/fac/sci/mathsys/). My research focuses on making machine learning systems more robust, secure, and understandable. I'm driven by a curiosity for understanding **how** and **why** deep learning models work, from their core training dynamics to their behaviour in complex, real-world scenarios.</p>
+
+  <p>Some of my recent projects and interests include:</p>
+  <ul>
+  <li><strong>Backdoor and weight manipulation attacks</strong> in facial recognition systems</li>
+  <li>Reconstructing training data from audio classifiers</li>
+  <li>Training dynamics of neural networks</li>
+  </ul>
+</div>
+:::
+
+---
+
+## Selected Projects
+
+### Variance Dichotomy in Feature Spaces of Facial Recognition Systems 
+- Published in <strong>Transactions on Machine Learning Research (TMLR)</strong> [@bowditch2025].  
+- Demonstrates that several open-source facial recognition networks (e.g. FaceNet, ArcFace, AdaFace) exhibit a **“variance dichotomy”** i.e. their learned feature vectors approximately lie in a low-dimensional subspace of the full embedding space.  
+- Reveals that this structure acts as a <strong>weak intrinsic defense</strong> against sequentially installed <strong>weight manipulation (backdoor)</strong> attacks proposed by [@zehavi2023], where adversaries attempt to anonymise specific identities by directly modifying model parameters without retraining.
+
+::: {.center-caption}
+![Accuracy of ArcFace under sequential weight manipulation attacks. Benign accuracy initially drops sharply, then unexpectedly recovers (“double descent”), revealing a structural resistance to backdoor attacks.](images/arcface_ba.png)
+:::
+
+- Explores how attackers can <strong>circumvent this defense</strong>, proposing a modified approach that allows a far greater number of successful backdoors to be installed while maintaining benign accuracy.
+
+
+::: {.center-caption}
+![A modified backdoor method avoids the sharp drop in benign accuracy, enabling many more successful backdoors.](images/arcface_ba_modified.png)
+:::
+
+### Reconstructing Training Data from Audio Classifiers with Diffusion Based Enhancement (Ongoing)
+- While generalising effectively to new data, neural networks can retain information from their training examples as a side effect of training.
+- This information can be extracted from the parameters of trained models, potentially leaking sensitive data.
+- This project use investigates the extent to which training data can be reconstructed from audio classifiers, and whether diffusion models can be used to enhance the quality of these reconstructions.
+
+::: {.columns}
+
+::: {.column width="50%"}
+::: {.center-caption}
+![Original training data](248.wav)
+:::
+:::
+
+::: {.column width="50%"}
+::: {.center-caption}
+![Reconstruction from classifier (with diffusion enhancement)](output_248_loud.wav)
+:::
+:::
+
+:::
+
+---
+
+## Education
+- **PhD in Mathematics for Real-World Systems** (2023 - Present)  
+  University of Warwick, UK  
+
+- **MSc in Mathematics for Real-World Systems (Distinction)** (2022 - 2023)\
+  University of Warwick, UK
+
+- **MMath in Mathematics (First Class Honours)** (2017 - 2021)  
+  University of Bath, UK  
+
+---
+
+## Work Experience
+- **Customer Data Analyst** (2021- 2022)  
+  Screwfix Head Office, Yeovil, UK
+
+---
+
+## Contact
+
+Please feel free to contact me via email: matthew.bowditch@warwick.ac.uk 
+
+You can also find me on: [GitHub](https://github.com/mbowditch1) 
+<!-- · [LinkedIn](https://linkedin.com/in/yourusername) -->
+
+---
+
+## Publications
+
+::: {#refs-publications}
+:::
+
+---
+
+## References
+
+::: {#refs-main}
+:::
