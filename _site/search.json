@@ -1,19 +1,5 @@
 [
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "A list of my publications, generated automatically from my BibTeX file."
-  },
-  {
-    "objectID": "publications.html#my-work",
-    "href": "publications.html#my-work",
-    "title": "Publications",
-    "section": "",
-    "text": "A list of my publications, generated automatically from my BibTeX file."
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Matt Bowditch",
@@ -21,11 +7,11 @@
     "text": "Hi, I’m Matt, a PhD student at the University of Warwick’s Mathematics for Real-World Systems CDT. My research focuses on making machine learning systems more robust, secure, and understandable. I’m driven by a curiosity for understanding how and why deep learning models work, from their core training dynamics to their behaviour in complex, real-world scenarios.\n\n\nSome of my recent projects and interests include:\n\n\n\nBackdoor and weight manipulation attacks in facial recognition systems\n\n\nReconstructing training data from audio classifiers\n\n\nTraining dynamics of neural networks"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Matt Bowditch",
     "section": "",
-    "text": "About this site"
+    "text": "Hi, I’m Matt, a PhD student at the University of Warwick’s Mathematics for Real-World Systems CDT. My research focuses on making machine learning systems more robust, secure, and understandable. I’m driven by a curiosity for understanding how and why deep learning models work, from their core training dynamics to their behaviour in complex, real-world scenarios.\n\n\nSome of my recent projects and interests include:\n\n\n\nBackdoor and weight manipulation attacks in facial recognition systems\n\n\nReconstructing training data from audio classifiers\n\n\nTraining dynamics of neural networks"
   },
   {
     "objectID": "index.html#selected-projects",
@@ -35,18 +21,25 @@
     "text": "Selected Projects\n\nVariance Dichotomy in Feature Spaces of Facial Recognition Systems\n\nPublished in Transactions on Machine Learning Research (TMLR) (Bowditch et al. 2025).\n\nDemonstrates that several open-source facial recognition networks (e.g. FaceNet, ArcFace, AdaFace) exhibit a “variance dichotomy” i.e. their learned feature vectors approximately lie in a low-dimensional subspace of the full embedding space.\n\nReveals that this structure acts as a weak intrinsic defense against sequentially installed weight manipulation (backdoor) attacks proposed by (Zehavi, Nitzan, and Shamir 2024), where adversaries attempt to anonymise specific identities by directly modifying model parameters without retraining.\n\n\n\n\n\nAccuracy of ArcFace under sequential weight manipulation attacks. Benign accuracy initially drops sharply, then unexpectedly recovers (“double descent”), revealing a structural resistance to backdoor attacks.\n\n\n\n\nExplores how attackers can circumvent this defense, proposing a modified approach that allows a far greater number of successful backdoors to be installed while maintaining benign accuracy.\n\n\n\n\n\nA modified backdoor method avoids the sharp drop in benign accuracy, enabling many more successful backdoors.\n\n\n\n\n\nReconstructing Training Data from Audio Classifiers with Diffusion Based Enhancement (Ongoing)\n\nWhile generalising effectively to new data, neural networks can retain information from their training examples as a side effect of training.\nThis information can be extracted from the parameters of trained models, potentially leaking sensitive data.\nThis project use investigates the extent to which training data can be reconstructed from audio classifiers, and whether diffusion models can be used to enhance the quality of these reconstructions.\n\n\n\n\n\n\nAudio\nOriginal training data\n\n\n\n\n\n\n\nAudio\nReconstruction from classifier (with diffusion enhancement)"
   },
   {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Matt Bowditch",
+    "section": "Education",
+    "text": "Education\n\nPhD in Mathematics for Real-World Systems (2023 - Present)\nUniversity of Warwick, UK\nMSc in Mathematics for Real-World Systems (Distinction) (2022 - 2023)\nUniversity of Warwick, UK\nMMath in Mathematics (First Class Honours) (2017 - 2021)\nUniversity of Bath, UK"
+  },
+  {
+    "objectID": "index.html#work-experience",
+    "href": "index.html#work-experience",
+    "title": "Matt Bowditch",
+    "section": "Work Experience",
+    "text": "Work Experience\n\nCustomer Data Analyst (2021- 2022)\nScrewfix Head Office, Yeovil, UK"
+  },
+  {
     "objectID": "index.html#contact",
     "href": "index.html#contact",
     "title": "Matt Bowditch",
     "section": "Contact",
     "text": "Contact\nPlease feel free to contact me via email: matthew.bowditch@warwick.ac.uk\nYou can also find me on: GitHub"
-  },
-  {
-    "objectID": "index.html#my-publications",
-    "href": "index.html#my-publications",
-    "title": "Matthew Bowditch",
-    "section": "My Publications",
-    "text": "My Publications\n\n\nBowditch, Matthew, Mike Paterson, Matthias Englert, and Ranko Lazic. 2025. “Variance Dichotomy in Feature Spaces of Facial Recognition Systems Is a Weak Defense Against Simple Weight Manipulation Attacks.” Transactions on Machine Learning Research."
   },
   {
     "objectID": "index.html#publications",
@@ -63,31 +56,10 @@
     "text": "References\n\n\nZehavi, Irad, Roee Nitzan, and Adi Shamir. 2024. “Facial Misrecognition Systems: Simple Weight Manipulations Force DNNs to Err Only on Specific Persons.” CoRR."
   },
   {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Matt Bowditch",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "Hi, I’m Matt, a PhD student at the University of Warwick’s Mathematics for Real-World Systems CDT. My research focuses on making machine learning systems more robust, secure, and understandable. I’m driven by a curiosity for understanding how and why deep learning models work, from their core training dynamics to their behaviour in complex, real-world scenarios.\n\n\nSome of my recent projects and interests include:\n\n\n\nBackdoor and weight manipulation attacks in facial recognition systems\n\n\nReconstructing training data from audio classifiers\n\n\nTraining dynamics of neural networks"
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Matt Bowditch",
-    "section": "Education",
-    "text": "Education\n\nPhD in Mathematics for Real-World Systems (2023 - Present)\nUniversity of Warwick, UK\nMSc in Mathematics for Real-World Systems (Distinction) (2022 - 2023)\nUniversity of Warwick, UK\nMMath in Mathematics (First Class Honours) (2017 - 2021)\nUniversity of Bath, UK"
-  },
-  {
-    "objectID": "index.html#education-and-work-experience",
-    "href": "index.html#education-and-work-experience",
-    "title": "Matthew Bowditch",
-    "section": "Education and Work Experience",
-    "text": "Education and Work Experience\n\nPhD in Mathematics for Real-World Systems (2023 - Present)\nUniversity of Warwick, UK\nMSc in Mathematics for Real-World Systems (Distinction) (2022 - 2023)\nUniversity of Warwick, UK\nMMath in Mathematics (First Class Honours) (2017 - 2020)\nUniversity of Bath, UK"
-  },
-  {
-    "objectID": "index.html#work-experience",
-    "href": "index.html#work-experience",
-    "title": "Matt Bowditch",
-    "section": "Work Experience",
-    "text": "Work Experience\n\nCustomer Data Analyst (2021- 2022)\nScrewfix Head Office, Yeovil, UK"
+    "text": "About this site"
   }
 ]
